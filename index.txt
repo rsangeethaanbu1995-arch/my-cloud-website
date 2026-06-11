@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Static Website</title>
+</head>
+<body>
+    <h1>Welcome to My Cloud Hosted Website</h1>
+    <p>This website is deployed on a cloud platform.</p>
+</body>
+</html>
